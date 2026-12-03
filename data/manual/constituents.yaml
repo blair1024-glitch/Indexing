@@ -16,207 +16,207 @@
 #
 # 不要手動改 as_of 來「續命」——那等於關掉過期保護。
 
-as_of: 2026-11-30
-source_note: 復華投信官方持股 API（fundID=ETF21），追蹤指數：臺灣指數公司特選臺灣上市上櫃科技優息指數（自動鏡像，2026-11-30
+as_of: 2026-12-03
+source_note: 復華投信官方持股 API（fundID=ETF21），追蹤指數：臺灣指數公司特選臺灣上市上櫃科技優息指數（自動鏡像，2026-12-03
   寫入）
 constituents:
 - stock_id: '2357'
   name: 華碩電腦
   market: TWSE
-  weight: 0.04148
+  weight: 0.04066
 - stock_id: '3034'
   name: 聯詠科技
   market: TWSE
-  weight: 0.03952
+  weight: 0.03871
 - stock_id: '2379'
   name: 瑞昱半導
   market: TWSE
-  weight: 0.03808
-- stock_id: '3045'
-  name: 台灣大哥
-  market: TWSE
-  weight: 0.03739
-- stock_id: '2412'
-  name: 中華電信
-  market: TWSE
-  weight: 0.03645
+  weight: 0.03596
 - stock_id: '2474'
   name: 可成科技
   market: TWSE
-  weight: 0.03644
-- stock_id: '4904'
-  name: 遠傳電信
+  weight: 0.03582
+- stock_id: '3045'
+  name: 台灣大哥
   market: TWSE
-  weight: 0.03078
+  weight: 0.03563
+- stock_id: '2412'
+  name: 中華電信
+  market: TWSE
+  weight: 0.03454
 - stock_id: '2347'
   name: 聯強國際
   market: TWSE
-  weight: 0.03029
+  weight: 0.0297
+- stock_id: '4904'
+  name: 遠傳電信
+  market: TWSE
+  weight: 0.02946
 - stock_id: '2382'
   name: 廣達電腦
   market: TWSE
-  weight: 0.02845
+  weight: 0.02794
 - stock_id: '3231'
   name: 緯創資通
   market: TWSE
-  weight: 0.02841
-- stock_id: '2377'
-  name: 微星科技
-  market: TWSE
-  weight: 0.02476
+  weight: 0.02786
 - stock_id: '5434'
   name: 崇越科技
   market: TWSE
-  weight: 0.02433
+  weight: 0.02497
 - stock_id: '2404'
   name: 漢唐集成
   market: TWSE
-  weight: 0.02419
+  weight: 0.02425
+- stock_id: '2377'
+  name: 微星科技
+  market: TWSE
+  weight: 0.02418
 - stock_id: '3260'
   name: 威剛科技
   market: TWSE
-  weight: 0.02409
+  weight: 0.02361
 - stock_id: '3044'
   name: 健鼎科技
   market: TWSE
-  weight: 0.02247
-- stock_id: '2376'
-  name: 技嘉科技
-  market: TWSE
-  weight: 0.02197
+  weight: 0.02325
 - stock_id: '6409'
   name: 旭隼科技
   market: TWSE
-  weight: 0.02191
+  weight: 0.02224
 - stock_id: '3702'
   name: 大聯大控
   market: TWSE
-  weight: 0.02176
+  weight: 0.02171
 - stock_id: '3008'
   name: 大立光電
   market: TWSE
-  weight: 0.02169
-- stock_id: '6139'
-  name: 亞翔工程
+  weight: 0.02155
+- stock_id: '2376'
+  name: 技嘉科技
   market: TWSE
-  weight: 0.02143
+  weight: 0.02154
 - stock_id: '5269'
   name: 祥碩科技
   market: TWSE
-  weight: 0.02118
-- stock_id: '6691'
-  name: 洋基工程
+  weight: 0.0214
+- stock_id: '6139'
+  name: 亞翔工程
   market: TWSE
-  weight: 0.0207
-- stock_id: '3706'
-  name: 神達控股
-  market: TWSE
-  weight: 0.01986
+  weight: 0.02098
 - stock_id: '3023'
   name: 信邦電子
   market: TWSE
-  weight: 0.01954
-- stock_id: '5347'
-  name: 世界先進
+  weight: 0.02022
+- stock_id: '6691'
+  name: 洋基工程
   market: TWSE
-  weight: 0.01884
-- stock_id: '5483'
-  name: 中美矽晶
-  market: TWSE
-  weight: 0.01871
-- stock_id: '2317'
-  name: 鴻海精密
-  market: TWSE
-  weight: 0.01869
+  weight: 0.02015
 - stock_id: '6278'
   name: 台灣表面
   market: TWSE
-  weight: 0.01845
+  weight: 0.01995
+- stock_id: '3706'
+  name: 神達控股
+  market: TWSE
+  weight: 0.01989
+- stock_id: '5483'
+  name: 中美矽晶
+  market: TWSE
+  weight: 0.01902
+- stock_id: '2317'
+  name: 鴻海精密
+  market: TWSE
+  weight: 0.01837
+- stock_id: '5347'
+  name: 世界先進
+  market: TWSE
+  weight: 0.01826
 - stock_id: '8112'
   name: 至上電子
   market: TWSE
-  weight: 0.01494
+  weight: 0.01487
 - stock_id: '6121'
   name: 新普科技
   market: TWSE
-  weight: 0.01448
+  weight: 0.01457
 - stock_id: '8069'
   name: 元太科技
   market: TWSE
-  weight: 0.0144
-- stock_id: '2356'
-  name: 英業達股
-  market: TWSE
-  weight: 0.01329
-- stock_id: '6257'
-  name: 矽格股份
-  market: TWSE
-  weight: 0.01287
-- stock_id: '2303'
-  name: 聯華電子
-  market: TWSE
-  weight: 0.01282
-- stock_id: '2301'
-  name: 光寶科技
-  market: TWSE
-  weight: 0.01282
+  weight: 0.01412
 - stock_id: '3264'
   name: 欣銓科技
   market: TWSE
-  weight: 0.0128
-- stock_id: '6191'
-  name: 精成科技
+  weight: 0.014
+- stock_id: '6257'
+  name: 矽格股份
   market: TWSE
-  weight: 0.0116
-- stock_id: '2458'
-  name: 義隆電子
+  weight: 0.01386
+- stock_id: '2301'
+  name: 光寶科技
   market: TWSE
-  weight: 0.01091
-- stock_id: '3211'
-  name: 順達科技
+  weight: 0.01373
+- stock_id: '2356'
+  name: 英業達股
   market: TWSE
-  weight: 0.01089
+  weight: 0.01322
+- stock_id: '2303'
+  name: 聯華電子
+  market: TWSE
+  weight: 0.013
 - stock_id: '3563'
   name: 牧德科技
   market: TWSE
-  weight: 0.01085
+  weight: 0.01209
+- stock_id: '6191'
+  name: 精成科技
+  market: TWSE
+  weight: 0.01203
+- stock_id: '3211'
+  name: 順達科技
+  market: TWSE
+  weight: 0.01133
+- stock_id: '2458'
+  name: 義隆電子
+  market: TWSE
+  weight: 0.0112
 - stock_id: '4966'
   name: 譜瑞-KY
   market: TWSE
-  weight: 0.01051
+  weight: 0.01058
 - stock_id: '2352'
   name: 佳世達科
   market: TWSE
-  weight: 0.01045
-- stock_id: '6548'
-  name: 長華科技
-  market: TWSE
-  weight: 0.00941
+  weight: 0.01043
 - stock_id: '5536'
   name: 聖暉工程
   market: TWSE
-  weight: 0.0091
+  weight: 0.00962
+- stock_id: '6548'
+  name: 長華科技
+  market: TWSE
+  weight: 0.00955
 - stock_id: '3227'
   name: 原相科技
   market: TWSE
-  weight: 0.00857
+  weight: 0.00858
 - stock_id: '5469'
   name: 瀚宇博德
   market: TWSE
-  weight: 0.00846
+  weight: 0.00856
 - stock_id: '3090'
   name: 日電貿股
   market: TWSE
-  weight: 0.00796
+  weight: 0.00831
 - stock_id: '8422'
   name: 可寧衛股
   market: TWSE
-  weight: 0.00786
+  weight: 0.00794
 - stock_id: '8070'
   name: 長華電材
   market: TWSE
-  weight: 0.00629
+  weight: 0.00665
 - stock_id: '4915'
   name: 致伸科技
   market: TWSE
-  weight: 0.00608
+  weight: 0.00589
